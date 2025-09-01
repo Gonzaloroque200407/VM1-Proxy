@@ -1,0 +1,8 @@
+# logs/temp
+nohup.out
+*.log
+# artefatos
+**/.DS_Store
+# nada de segredos
+.env
+
